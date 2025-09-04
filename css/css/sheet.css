@@ -1,0 +1,91 @@
+*{
+margin: 0;
+padding: 0;
+    
+}
+.header{
+    background: black;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+
+nav{
+    margin: 6px;
+    color: gray;
+}
+ul,li{
+  display: inline;
+  font-size: 20px;
+  list-style-type: none;
+  cursor: pointer;
+}
+li:hover{
+color: white;
+}
+
+.box{
+    border: 2px solid black;
+    width:220px;
+    height: 380px;
+    display: inline-block;
+    margin: 20px ;
+
+}
+.box:hover{
+    
+color: white;
+background-color: black;
+}
+img{
+    width:220px;
+    height: 280px;
+}
+.Recipe button{
+    margin: 12px;
+    background-color: black;
+    color: white;
+    border-radius: 2px;
+    cursor: pointer;
+    padding: 4px;
+}
+.Recipe{
+    text-align: center;
+    justify-content: center;
+    align-items: justify;
+    background-attachment: scrol;
+
+}
+.contact{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    
+}
+
+label,input{
+
+    justify-content: center;
+    align-items: center;
+    margin: 6px;
+}
+.contact button ,a{
+    padding: 8px 15px;
+    margin: 10px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+}
+.contact a:hover{
+    color:blue;
+}
+
+
+
+    
